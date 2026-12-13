@@ -687,6 +687,11 @@ export default function LandingPage() {
                       "That depends on the model you run. MailMinder does not train its own model — categories and summaries come from the LLM you configure, so larger and newer models generally do better.",
                   },
                   {
+                    question: "Who built MailMinder?",
+                    answer:
+                      "James Sesler designed, specified, and reviewed it, and owns its testing and releases. AI coding agents wrote much of the implementation from written specs, under a review protocol where a separate review agent audits each phase and CI must pass before merge. The specs and the protocol are in the repository's roadmap folder.",
+                  },
+                  {
                     question: "Where do I get help or report a bug?",
                     answer:
                       "MailMinder is a community open-source project. Open an issue on GitHub; see SECURITY.md for reporting vulnerabilities privately.",
@@ -795,7 +800,14 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="border-t border-border/40 pt-8">
-            <p className="text-xs text-muted-foreground">MailMinder is open source under the Apache-2.0 license.</p>
+            <p className="text-xs text-muted-foreground">
+              MailMinder is open source under the Apache-2.0 license. Designed, specified, and reviewed by James
+              Sesler; much of the implementation written by AI coding agents under{" "}
+              <a href={`${REPO_URL}/tree/main/roadmap`} className="underline hover:text-foreground">
+                written specs and a review protocol
+              </a>
+              .
+            </p>
           </div>
         </div>
       </footer>
